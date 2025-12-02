@@ -29,7 +29,7 @@ const CartSideBar = ({ isHome, scrolled }: CartSideBarProps) => {
               isHome ? (scrolled ? "bg-[#262626] text-white" : "bg-white") : "bg-[#262626] text-white"
             } group-hover:text-white duration-300 text-[#262626] text-[12px] font-semibold flex items-center justify-center`}
           >
-            0
+            3
           </p>
         </div>
       </SheetTrigger>

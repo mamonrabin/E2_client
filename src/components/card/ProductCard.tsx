@@ -2,8 +2,13 @@ import React from "react";
 import CardSlider from "./CardSlider";
 import TooltipIcon from "./TooltipIcon";
 import Link from "next/link";
+import { TProducts } from "@/src/types";
 
-const ProductCard = ({ product }) => {
+interface ProductCardProps {
+  product:TProducts
+}
+
+const ProductCard:React.FC<ProductCardProps> = ({ product }) => {
   const { title, price, mrpPrice, thumbelImage, images, id } = product;
   return (
     <div className="bg-white md:p-4 border border-gray-200 group">

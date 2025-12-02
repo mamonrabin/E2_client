@@ -32,7 +32,7 @@ export const productList = [
     sku: "AB-125486",
     label: "Best Seller",
     discount: 20,
-    rating: 2,
+   
     availability: "In stock",
   },
   {
@@ -51,7 +51,7 @@ export const productList = [
     sku: "ABC-145487",
     label: "hot",
     discount: 10,
-    rating: 2.5,
+    rating: 3,
     availability: "In stock",
   },
   {
@@ -164,7 +164,84 @@ export const productList = [
     sku: "AB-125486",
     label: "Best Seller",
     discount: 13,
-    rating: 2,
+   
+    availability: "In stock",
+  },
+  {
+    id: 9,
+    title: "Pink Printed and Embroidered Cotton Saree",
+    price: 3500,
+    mrpPrice: 4201,
+    description:
+      "Green texture printed vortex-viscose-cotton kameez with purple embroidery. Comes with green printed vortex-viscose-cotton shalwar and matching printed viscose-cotton dupatta with tassels.",
+    size: ["s", "m", "xl"],
+    category: "Micro Bikini",
+    thumbelImage: product16,
+    backViewImage: product15,
+    images: [product15, product16, product1, product2],
+    quintity: 20,
+    sku: "AB-125486",
+    label: "Best Seller",
+    discount: 13,
+   
+    availability: "In stock",
+  },
+
+    {
+    id: 10,
+    title: "Pink Printed and Embroidered Cotton Saree",
+    price: 3500,
+    mrpPrice: 4201,
+    description:
+      "Green texture printed vortex-viscose-cotton kameez with purple embroidery. Comes with green printed vortex-viscose-cotton shalwar and matching printed viscose-cotton dupatta with tassels.",
+    size: ["s", "m", "xl"],
+    category: "Micro Bikini",
+    thumbelImage: product2,
+    backViewImage: product1,
+    images: [product15, product16, product1, product2],
+    quintity: 20,
+    sku: "AB-125486",
+    label: "Best Seller",
+    discount: 13,
+   
+    availability: "In stock",
+  },
+    {
+    id: 11,
+    title: "Pink Printed and Embroidered Cotton Saree",
+    price: 3500,
+    mrpPrice: 4201,
+    description:
+      "Green texture printed vortex-viscose-cotton kameez with purple embroidery. Comes with green printed vortex-viscose-cotton shalwar and matching printed viscose-cotton dupatta with tassels.",
+    size: ["s", "m", "xl"],
+    category: "Micro Bikini",
+    thumbelImage: product4,
+    backViewImage: product3,
+    images: [product15, product16, product1, product2],
+    quintity: 20,
+    sku: "AB-125486",
+    label: "Best Seller",
+    discount: 13,
+   
+    availability: "In stock",
+  },
+    {
+    id: 12,
+    title: "Pink Printed and Embroidered Cotton Saree",
+    price: 3500,
+    mrpPrice: 4201,
+    description:
+      "Green texture printed vortex-viscose-cotton kameez with purple embroidery. Comes with green printed vortex-viscose-cotton shalwar and matching printed viscose-cotton dupatta with tassels.",
+    size: ["s", "m", "xl"],
+    category: "Micro Bikini",
+    thumbelImage: product6,
+    backViewImage: product5,
+    images: [product15, product16, product1, product2],
+    quintity: 20,
+    sku: "AB-125486",
+    label: "Best Seller",
+    discount: 13,
+   
     availability: "In stock",
   },
 ];

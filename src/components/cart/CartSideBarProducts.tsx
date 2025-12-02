@@ -6,7 +6,11 @@ import AddBtn from "./AddBtn";
 import { LuTrash2 } from "react-icons/lu";
 import Link from "next/link";
 
-const CartSideBarProducts = ({ closeSidebar }) => {
+interface CartSideBarProductsProps {
+  closeSidebar: () => void;
+}
+
+const CartSideBarProducts = ({ closeSidebar }: CartSideBarProductsProps) => {
   const isEmpty = cartList.length === 0;
 
   return (

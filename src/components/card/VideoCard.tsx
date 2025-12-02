@@ -1,8 +1,13 @@
 import Image from 'next/image';
 import React from 'react';
 import VideoQuickView from './VideoQuickView';
+import { TVideo } from '@/src/types';
 
-const VideoCard = ({video}) => {
+interface VideoCardProps {
+    video:TVideo
+}
+
+const VideoCard:React.FC<VideoCardProps> = ({video}) => {
     return (
         <div className=''>
             <div className='lg:h-[420px] w-ful rounded-t relative'>

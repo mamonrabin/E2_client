@@ -10,12 +10,14 @@ import "swiper/css";
 import "swiper/css/navigation";
 
 import { SlArrowLeft, SlArrowRight } from "react-icons/sl";
-import { Tags } from "lucide-react";
+
 
 import ProductCard from "../card/ProductCard";
 import { IoIosArrowForward } from "react-icons/io";
 
 import { useWindowSize } from "@/src/hooks/useWindowSize";
+import Link from "next/link";
+import { TbShoppingBagDiscount } from "react-icons/tb";
 
 const SpcielOffer = () => {
   const windowWidth = useWindowSize();
@@ -28,11 +30,13 @@ const SpcielOffer = () => {
   return (
     <div className="Container mt-6">
       {/* Header */}
-      <div className="border-b border-[#6A5ACD] pb-2">
+      <div className="border-b border-[#6A5ACD]/40 pb-2">
         <div className="inline-flex rounded-[2px] items-center gap-2 bg-[#6A5ACD] text-white border-2 border-[#6A5ACD]">
-          <h2 className="px-2 text-base font-medium capitalize">Special Offer</h2>
+          <h2 className="px-2 text-base font-medium capitalize">
+            Special Offer
+          </h2>
           <p className="bg-white text-[#6A5ACD] py-2 px-2 rounded-[2px]">
-            <Tags size={18} />
+            <TbShoppingBagDiscount size={18} />
           </p>
         </div>
       </div>
@@ -54,7 +58,7 @@ const SpcielOffer = () => {
             <div className="absolute  md:top-[42%] md:right-8 right-0 z-10 -translate-y-1/2">
               <button
                 onClick={() => swiperRef.current?.slideNext()}
-                 className="cursor-pointer md:w-10 w-7 md:h-10 h-7 md:rounded-full rounded  md:hover:bg-white hover:bg-primary md:hover:text-secondary hover:text-white duration-300 md:text-white/40 text-secondary/40  border md:border-white/40 border-secondary/40 flex items-center justify-center"
+                className="cursor-pointer md:w-10 w-7 md:h-10 h-7 md:rounded-full rounded  md:hover:bg-white hover:bg-primary md:hover:text-secondary hover:text-white duration-300 md:text-white/40 text-secondary/40  border md:border-white/40 border-secondary/40 flex items-center justify-center"
               >
                 <SlArrowRight size={16} />
               </button>
@@ -76,7 +80,7 @@ const SpcielOffer = () => {
           speed={900}
           onSwiper={(swiper) => (swiperRef.current = swiper)}
         >
-          {productList.map((product) => (
+          {productList.slice(0, 8).map((product) => (
             <SwiperSlide key={product.id} className="cursor-grab md:mt-0 mt-6">
               <ProductCard product={product} />
             </SwiperSlide>
@@ -85,14 +89,16 @@ const SpcielOffer = () => {
       </div>
 
       {/* View More */}
-      <div className="flex items-center group gap-1 mt-2 cursor-pointer md:justify-end justify-center">
-        <p className="text-base capitalize hover:text-primary duration-300 font-medium tracking-wider">
-          view more
-        </p>
-        <p className="group-hover:text-primary duration-300">
-          <IoIosArrowForward size={14} />
-        </p>
-      </div>
+      <Link href="/shop">
+        <div className="flex items-center group gap-1 mt-2 cursor-pointer md:justify-end justify-center">
+          <p className="text-base capitalize hover:text-primary duration-300 font-medium tracking-wider">
+            view more
+          </p>
+          <p className="group-hover:text-primary duration-300">
+            <IoIosArrowForward size={14} />
+          </p>
+        </div>
+      </Link>
     </div>
   );
 };

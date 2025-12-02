@@ -7,7 +7,13 @@ import type { Swiper as SwiperType } from "swiper";
 
 import "swiper/css";
 import "swiper/css/pagination";
-const CardSlider = ({ thumbelImage, images = [] }) => {
+
+interface CardSliderProps {
+  thumbelImage: string | import("next/image").StaticImageData;
+  images?: string[] | import("next/image").StaticImageData[];
+}
+
+const CardSlider = ({ thumbelImage, images = [] }: CardSliderProps) => {
   const swiperRef = useRef<SwiperType>(null);
   const allImages = [thumbelImage, ...images];
 

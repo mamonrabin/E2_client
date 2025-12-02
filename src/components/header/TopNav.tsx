@@ -62,7 +62,7 @@ const TopNav = () => {
       >
         {offerList.map((offer) => (
           <SwiperSlide key={offer.id} className=" mt-[3px] flex items-center justify-center">
-            <p className="text-sm tracking-wider font-medium uppercase line-clamp-1">{offer.text}</p>
+            <p className="md:text-sm text-[12px] tracking-wider font-medium uppercase line-clamp-1">{offer.text}</p>
           </SwiperSlide>
         ))}
       </Swiper>

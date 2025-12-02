@@ -3,6 +3,7 @@ import Footer from "@/src/components/footer/Footer";
 import TopFooter from "@/src/components/footer/TopFooter";
 import NavBar from "@/src/components/header/NavBar";
 import TopNav from "@/src/components/header/TopNav";
+import ScrollToBottomToTop from "@/src/shared/ScrollToBottomToTop";
 
 export default function layout({
   children,
@@ -17,6 +18,7 @@ export default function layout({
       <TopFooter/>
       <Footer/>
       <CopyRight />
+      <ScrollToBottomToTop/>
     </div>
   );
 }

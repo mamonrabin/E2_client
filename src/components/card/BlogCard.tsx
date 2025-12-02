@@ -4,12 +4,15 @@ import Link from "next/link";
 import React from "react";
 
 import ceoImage from "@/src/assets/blogs/avatar-1.png";
+import { TBlog } from "@/src/types";
 
 
+interface BlogCardProps {
+  blog:TBlog
+}
 
 
-
-const BlogCard = ({ blog }) => {
+const BlogCard:React.FC<BlogCardProps> = ({ blog }) => {
   return (
     <div className="relative group inline-flex flex-col rounded border border-[#7D60F9]/20  transition-all duration-300  bg-white ">
       {/* Card Image */}
