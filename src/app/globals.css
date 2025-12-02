@@ -50,7 +50,7 @@
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: #0FB2AE;
+  --primary: #0fb2ae;
   --primary-foreground: oklch(0.985 0 0);
   --secondary: #293837;
   --secondary-foreground: oklch(0.205 0 0);
@@ -84,9 +84,9 @@
   --card-foreground: oklch(0.985 0 0);
   --popover: oklch(0.205 0 0);
   --popover-foreground: oklch(0.985 0 0);
-  --primary: #2B748A;
+  --primary: #2b748a;
   --primary-foreground: oklch(0.205 0 0);
-  --secondary: #00475C;
+  --secondary: #00475c;
   --secondary-foreground: oklch(0.985 0 0);
   --muted: oklch(0.269 0 0);
   --muted-foreground: oklch(0.708 0 0);
@@ -133,11 +133,10 @@
 }
 
 .custom-pagination .swiper-pagination-bullet-active {
-  background: transparent;   /* empty center */
-  border: 1px solid white;   /* ring */
-  transform: scale(1.4);     /* slightly bigger */
+  background: transparent; /* empty center */
+  border: 1px solid white; /* ring */
+  transform: scale(1.4); /* slightly bigger */
 }
-
 
 /* Reusable hover background slide effect */
 .btn-hover-slide {
@@ -156,26 +155,22 @@
 }
 
 .btn-hover-slide::before {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
-  background-color: #0FB2AE;
+  background-color: #0fb2ae;
   transform: translateY(0);
   transition: transform 0.3s ease-in-out;
   z-index: 0;
 }
 
 .btn-hover-slide:hover {
-  color: #0FB2AE;
+  color: #0fb2ae;
 }
 
 .btn-hover-slide:hover::before {
   transform: translateY(-100%);
 }
-
-
-
-
 
 /* .shiny-btn {
   position: relative;
@@ -202,3 +197,27 @@
   left: 100%;
 } */
 
+.syniEffect {
+  position: relative;
+  overflow: hidden;
+}
+
+.syniEffect::before {
+  position: absolute;
+  content: "";
+  left: -100%;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  transition: 0.5s;
+}
+
+.syniEffect:hover::before {
+  left: 100%;
+}

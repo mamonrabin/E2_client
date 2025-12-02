@@ -1,6 +1,6 @@
-import product1 from "@/src/assets/products/bp1.jpg";
-import product2 from "@/src/assets/products/bp2.jpg";
-import product3 from "@/src/assets/products/bp3.jpg";
+import product1 from "@/src/assets/products/p1.webp";
+import product2 from "@/src/assets/products/p10.webp";
+import product3 from "@/src/assets/products/p12.webp";
 export const cartList = [
   {
     id: 1,
@@ -26,4 +26,6 @@ export const cartList = [
     thumbelImage: product3,
     quintity: 1,
   },
+ 
+  
 ];

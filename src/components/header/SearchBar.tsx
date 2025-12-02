@@ -15,7 +15,7 @@ const SearchBar = () => {
       <SheetTrigger className="cursor-pointer">
         <GoSearch size={20} />
       </SheetTrigger>
-      <SheetContent className="lg:max-w-lg max-w-lg">
+      <SheetContent className="lg:max-w-lg max-w-lg  z-50">
         <div className="Container flex items-center justify-between uppercase border-b border-gray-300 py-2">
           <form className="w-full">
             <input 

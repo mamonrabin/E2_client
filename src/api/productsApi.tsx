@@ -1,19 +1,19 @@
-import product1 from "@/src/assets/products/bp1.jpg";
-import product2 from "@/src/assets/products/bp2.jpg";
-import product3 from "@/src/assets/products/bp3.jpg";
-import product4 from "@/src/assets/products/bp4.jpg";
-import product5 from "@/src/assets/products/bp5.jpg";
-import product6 from "@/src/assets/products/bp6.jpg";
-import product7 from "@/src/assets/products/bp7.jpg";
-import product8 from "@/src/assets/products/bp8.jpg";
-import product9 from "@/src/assets/products/bp9.jpg";
-import product10 from "@/src/assets/products/bp10.jpg";
-import product11 from "@/src/assets/products/bp11.jpg";
-import product12 from "@/src/assets/products/bp12.jpg";
-import product13 from "@/src/assets/products/bp13.jpg";
-import product14 from "@/src/assets/products/bp14.jpg";
-import product15 from "@/src/assets/products/bp15.jpg";
-import product16 from "@/src/assets/products/bp16.jpg";
+import product1 from "@/src/assets/products/p1.webp";
+import product2 from "@/src/assets/products/p2.webp";
+import product3 from "@/src/assets/products/p3.webp";
+import product4 from "@/src/assets/products/p4.webp";
+import product5 from "@/src/assets/products/p5.webp";
+import product6 from "@/src/assets/products/p6.webp";
+import product7 from "@/src/assets/products/p7.webp";
+import product8 from "@/src/assets/products/p8.webp";
+import product9 from "@/src/assets/products/p9.webp";
+import product10 from "@/src/assets/products/p10.webp";
+import product11 from "@/src/assets/products/p11.webp";
+import product12 from "@/src/assets/products/p12.webp";
+import product13 from "@/src/assets/products/p13.webp";
+import product14 from "@/src/assets/products/p14.webp";
+import product15 from "@/src/assets/products/p15.webp";
+import product16 from "@/src/assets/products/p16.webp";
 
 export const productList = [
   {
@@ -27,7 +27,7 @@ export const productList = [
     category: "Triangle Bikini",
     thumbelImage: product1,
     backViewImage: product2,
-    images: [product1, product2, product3, product4],
+    images: [product2, product3, product4],
     quintity: 20,
     sku: "AB-125486",
     label: "Best Seller",
@@ -46,7 +46,7 @@ export const productList = [
     category: "Bandeau Bikini",
     thumbelImage: product3,
     backViewImage: product4,
-    images: [product4, product3, product2, product1],
+    images: [product4, product2, product1],
     quintity: 25,
     sku: "ABC-145487",
     label: "hot",

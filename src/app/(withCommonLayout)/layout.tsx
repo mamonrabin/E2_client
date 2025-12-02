@@ -1,3 +1,6 @@
+import CopyRight from "@/src/components/footer/CopyRight";
+import Footer from "@/src/components/footer/Footer";
+import TopFooter from "@/src/components/footer/TopFooter";
 import NavBar from "@/src/components/header/NavBar";
 import TopNav from "@/src/components/header/TopNav";
 
@@ -11,6 +14,9 @@ export default function layout({
       <TopNav />
       <NavBar />
       {children}
+      <TopFooter/>
+      <Footer/>
+      <CopyRight />
     </div>
   );
 }

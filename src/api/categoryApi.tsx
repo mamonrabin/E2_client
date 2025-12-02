@@ -1,9 +1,14 @@
-
+import c1 from "@/src/assets/category/c1.webp"
+import c2 from "@/src/assets/category/c2.webp"
+import c3 from "@/src/assets/category/c3.webp"
+import c4 from "@/src/assets/category/c4.webp"
+import c5 from "@/src/assets/category/c5.webp"
 
 export const categoresiList = [
   {
     id: 1,
     category: "woman callection",
+    image:c1,
     subCategories:[
       {
         id:11,
@@ -26,6 +31,7 @@ export const categoresiList = [
   {
     id: 2,
     category: "man callection",
+    image:c2,
      subCategories:[
       {
         id:21,
@@ -56,6 +62,7 @@ export const categoresiList = [
   {
     id: 3,
     category: "children callection",
+    image:c3,
     subCategories:[
       {
         id:31,
@@ -81,7 +88,8 @@ export const categoresiList = [
   },
   {
     id: 4,
-    category: "accessories callection",
+    category: "accessories callect",
+    image:c4,
     subCategories:[
       {
         id:41,
@@ -108,6 +116,7 @@ export const categoresiList = [
   {
     id: 5,
     category: "custome accessories",
+    image:c5,
     subCategories:[
       {
         id:51,
