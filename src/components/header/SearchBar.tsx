@@ -36,8 +36,8 @@ const SearchBar = () => {
                 <li className="px-4 py-1 rounded-xl hover:bg-[#0FB2AE] hover:text-white duration-300 border border-gray-300 cursor-pointer">front</li>
                 <li className="px-4 py-1 rounded-xl hover:bg-[#0FB2AE] hover:text-white duration-300 border border-gray-300 cursor-pointer">pants</li>
                 <li className="px-4 py-1 rounded-xl hover:bg-[#0FB2AE] hover:text-white duration-300 border border-gray-300 cursor-pointer">shirt</li>
-                <li className="px-4 py-1 rounded-xl hover:bg-[#0FB2AE] hover:text-white duration-300 border border-gray-300 cursor-pointer">underwears</li>
-                <li className="px-4 py-1 rounded-xl hover:bg-[#0FB2AE] hover:text-white duration-300 border border-gray-300 cursor-pointer">belts</li>
+                <li className="px-4 hidden md:block py-1 rounded-xl hover:bg-[#0FB2AE] hover:text-white duration-300 border border-gray-300 cursor-pointer">underwears</li>
+                <li className="px-4 hidden md:block py-1 rounded-xl hover:bg-[#0FB2AE] hover:text-white duration-300 border border-gray-300 cursor-pointer">belts</li>
             </ul>
         </div>
       </SheetContent>

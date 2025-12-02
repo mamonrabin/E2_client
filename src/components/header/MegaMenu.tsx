@@ -1,4 +1,5 @@
 import { TCategory } from "@/src/types";
+import Link from "next/link";
 import React from "react";
 
 interface categoryProps {
@@ -28,15 +29,15 @@ const MegaMenu:React.FC<categoryProps> = ({ categories }) => {
             <ul className="space-y-1">
               {cat.subCategories.map((sub) => (
                 <li key={sub.id}>
-                  <a
-                    href="#"
+                  <Link
+                    href="/shop"
                     className="
                       text-[13px] text-primary hover:text-black 
                       transition-colors duration-300
                     "
                   >
                     {sub.subCategory}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>

@@ -5,42 +5,51 @@ import { menuList } from "@/src/utilits/NavItems";
 import Link from "next/link";
 import { IoIosArrowRoundForward } from "react-icons/io";
 
-const ResponsiveBar = ({ menuOpen }: { menuOpen: boolean }) => {
-  const [openMenu, setOpenMenu] = useState<number | null>(null); // Shop open?
-  const [openCategory, setOpenCategory] = useState<number | null>(null); // Category open?
+interface ResponsiveBarProps {
+  menuOpen: boolean;
+  setMenuOpen: (open: boolean) => void; // callback to close menu
+}
+
+const ResponsiveBar = ({ menuOpen, setMenuOpen }: ResponsiveBarProps) => {
+  const [openMenu, setOpenMenu] = useState<number | null>(null); 
+  const [openCategory, setOpenCategory] = useState<number | null>(null);
+
+  // Close menu when link is clicked
+  const handleLinkClick = () => {
+    setMenuOpen(false);
+    setOpenMenu(null);
+    setOpenCategory(null);
+  };
 
   return (
     <div
       className={`
-    bg-white min-h-screen z-50 w-full absolute top-24 Container p-4
-    transition-all duration-500 ease-in-out
-    ${menuOpen ? "translate-y-0 opacity-100" : "-translate-y-full opacity-0"}
-  `}
+        bg-white min-h-screen z-50 w-full absolute top-24 Container p-4
+        transition-all duration-500 ease-in-out
+        ${menuOpen ? "translate-y-0 opacity-100" : "-translate-y-full opacity-0"}
+      `}
     >
       <ul className="flex flex-col mt-6 gap-3 uppercase text-lg font-medium w-full">
         {menuList.map((item, index) => {
           const isOpen = openMenu === index;
 
           return (
-            <li
-              key={index}
-              className="border-b pb-3 text-primary cursor-pointer"
-            >
+            <li key={index} className="border-b pb-3 text-primary cursor-pointer">
               {/* MAIN MENU BUTTON */}
               <button
                 className="flex w-full items-center justify-between hover:text-[#262626] duration-300 cursor-pointer"
                 onClick={() => {
                   setOpenMenu(isOpen ? null : index);
-                  setOpenCategory(null); // reset second level
+                  setOpenCategory(null);
                 }}
               >
-                <span>{item.title}</span>
+                <Link href={item.link} onClick={handleLinkClick}>
+                  {item.title}
+                </Link>
 
                 {item.subMenu && (
                   <IoIosArrowRoundForward
-                    className={`transition-transform ${
-                      isOpen ? "rotate-90" : ""
-                    }`}
+                    className={`transition-transform ${isOpen ? "rotate-90" : ""}`}
                   />
                 )}
               </button>
@@ -52,7 +61,7 @@ const ResponsiveBar = ({ menuOpen }: { menuOpen: boolean }) => {
                     const isCategoryOpen = openCategory === cIndex;
 
                     return (
-                      <li key={cat.id} className=" cursor-pointer">
+                      <li key={cat.id} className="cursor-pointer">
                         {/* CATEGORY BUTTON */}
                         <button
                           className="flex w-full items-center hover:text-[#262626] duration-300 justify-between cursor-pointer"
@@ -79,11 +88,7 @@ const ResponsiveBar = ({ menuOpen }: { menuOpen: boolean }) => {
                                 key={sub.id}
                                 className="hover:text-[#262626] duration-300"
                               >
-                                <Link
-                                  href={`/shop/${sub.subCategory
-                                    .toLowerCase()
-                                    .replace(/ /g, "-")}`}
-                                >
+                                <Link href="/shop" onClick={handleLinkClick}>
                                   {sub.subCategory}
                                 </Link>
                               </li>

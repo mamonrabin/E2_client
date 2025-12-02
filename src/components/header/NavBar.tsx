@@ -120,7 +120,7 @@ const NavBar = () => {
       {/* RESPONSIVE BAR */}
       {menuOpen && (
         <div>
-          <ResponsiveBar menuOpen={menuOpen} />
+          <ResponsiveBar menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
         </div>
       )}
     </div>
